@@ -6,6 +6,17 @@ English: [README.en.md](README.en.md)
 
 > **Статус:** исследовательский прототип и пилотный транспорт. Есть офлайн-валидация и ограниченные измерения локальных моделей. Для межмашинной работы требуется добавить аутентификацию и защищённый транспорт; текущая файловая шина рассчитана на локальную среду.
 
+## Скриншоты
+
+Реальный вывод `scripts/aml_codec.py` и `verify.py`.
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="docs/screenshots/json-vs-aml.png"><img src="docs/screenshots/json-vs-aml.png" width="420" alt="Одно сообщение в NAM JSON и в AML"></a><br><sub>Одно сообщение в NAM JSON и в AML</sub></td>
+    <td align="center" valign="top"><a href="docs/screenshots/verify.png"><img src="docs/screenshots/verify.png" width="420" alt="Итог офлайн-проверки"></a><br><sub>Итог офлайн-проверки</sub></td>
+  </tr>
+</table>
+
 ## Быстрые ссылки
 
 - [Спецификация протокола](docs/PROTOCOL_SPEC.md) — конверт, типы сообщений, профили, валидация и ограничения безопасности.
