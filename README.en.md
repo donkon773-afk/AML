@@ -6,6 +6,17 @@
 
 > **Status:** Research prototype and pilot transport. Offline validation and limited local-model measurements are available. The current file bus is for a local environment; multi-machine use requires authenticated peers and a protected transport.
 
+## Screenshots
+
+Real output of `scripts/aml_codec.py` and `verify.py`.
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="docs/screenshots/json-vs-aml.png"><img src="docs/screenshots/json-vs-aml.png" width="420" alt="One message as NAM JSON and as AML"></a><br><sub>One message as NAM JSON and as AML</sub></td>
+    <td align="center" valign="top"><a href="docs/screenshots/verify.png"><img src="docs/screenshots/verify.png" width="420" alt="Offline verification summary"></a><br><sub>Offline verification summary</sub></td>
+  </tr>
+</table>
+
 ## Start here
 
 - [Protocol specification](docs/PROTOCOL_SPEC.en.md) — framing, message kinds, profiles, validation, and security limits.
