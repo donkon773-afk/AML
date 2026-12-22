@@ -1,5 +1,8 @@
 # AML/NAM
 
+> [!NOTE]
+> **Temporarily frozen.** AML/NAM is an experimental project and is not being developed right now. The code and documentation stay available as is, and work may resume later.
+
 **AML/NAM** is a compact text wire format for structured messages between agents and local software. This repository contains the protocol specification, Python and JavaScript codecs, Lark and GBNF grammars, the NAM/2 schema, a validating receiver, a file-bus prototype, tests, and reproducible reports.
 
 **Languages:** English | [Русский](README.md)
